@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/ASHIKA-N/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/ASHIKA-N/LeetCode/tree/master/0827-making-a-large-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ASHIKA-N/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ASHIKA-N/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3524-find-x-value-of-array-i](https://github.com/ASHIKA-N/LeetCode/tree/master/3524-find-x-value-of-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ASHIKA-N/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/ASHIKA-N/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ASHIKA-N/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -155,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
+## Two Pointers
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ASHIKA-N/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
