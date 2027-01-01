@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ASHIKA-N/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ASHIKA-N/LeetCode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0152-maximum-product-subarray](https://github.com/ASHIKA-N/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [0778-swim-in-rising-water](https://github.com/ASHIKA-N/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/ASHIKA-N/LeetCode/tree/master/0827-making-a-large-island) |
 | [1584-min-cost-to-connect-all-points](https://github.com/ASHIKA-N/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
@@ -111,12 +112,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/ASHIKA-N/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/ASHIKA-N/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/ASHIKA-N/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/ASHIKA-N/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [3498-reverse-degree-of-a-string](https://github.com/ASHIKA-N/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/ASHIKA-N/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -173,4 +177,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/ASHIKA-N/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
+| [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
 <!---LeetCode Topics End-->
