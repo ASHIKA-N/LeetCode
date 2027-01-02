@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/ASHIKA-N/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/ASHIKA-N/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ASHIKA-N/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/ASHIKA-N/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/ASHIKA-N/LeetCode/tree/master/0126-word-ladder-ii) |
 | [0208-implement-trie-prefix-tree](https://github.com/ASHIKA-N/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0720-longest-word-in-dictionary](https://github.com/ASHIKA-N/LeetCode/tree/master/0720-longest-word-in-dictionary) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ASHIKA-N/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/ASHIKA-N/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/ASHIKA-N/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
